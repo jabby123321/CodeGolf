@@ -11,7 +11,7 @@ def challenge2(s):
   vowels, count = ['a', 'e', 'i', 'o', 'u'], 0
 
   for c in s:
-    if c in vowels:
+    if c.lower() in vowels:
       count += 1
 
   return count
@@ -56,7 +56,7 @@ def challenge6(n):
   output = ""
 
   for i in range(1, n+1):
-    output += (" " * (n-i)) + ("*" * i) + "\n"
+    output += (" " * (n-i)) + ("#" * i) + "\n"
 
   return output[:-1]
 
@@ -127,11 +127,11 @@ def challenge11(n):
 
 
 def challenge12(s1, s2):
-  letters1, letters2 = letters = dict.fromkeys("abcdefghijklmnopqrstuvwxyz", 0), dict.fromkeys("abcdefghijklmnopqrstuvwxyz", 0)
+  letters1, letters2 = dict.fromkeys("abcdefghijklmnopqrstuvwxyz", 0), dict.fromkeys("abcdefghijklmnopqrstuvwxyz", 0)
 
   def calculate(s, dic):
     for c in s:
-      if c.lower() in dic.keys():
+      if c.lower() in dic:
         dic[c.lower()] += 1
 
   calculate(s1, letters1)
@@ -168,7 +168,6 @@ def challenge16(n):
   while len(digits) > 1:
     n = sum(digits)
     digits = list(map(int, list(str(n))))
-    print(digits)
   
   return digits[0]
 

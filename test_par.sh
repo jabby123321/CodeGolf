@@ -1,0 +1,1 @@
+CODE_GOLF_MODULE=par python -m unittest discover -s tests -v

@@ -141,7 +141,7 @@ e.g `challenge8(4)` returns `[0, 1, 1, 2]`
 
 __par 11__
 
-Implement Rot13 encryption preserving case, capitalisation, punctuation and spaces. Rot 13 is when a cesar shift of 13 is applied to a string, thereby the same shift can be used to reverse the cypher.
+Implement Rot13 encryption preserving case, capitalisation, punctuation and spaces. Rot 13 is when a cesar shift of 13 is applied to a string, thereby the same shift can be used to reverse the cypher. Letters will all be English.
 
 e.g `challenge9("aBc DeF!")` returns `"nOp QrS!"`
 
@@ -170,13 +170,13 @@ e.g `challenge11(3)` returns `[1, 2, 1]`
 
 e.g `challenge11(4)` returns `[1, 3, 3, 1]`
 `
-e.g `challenge11(4)` returns `[1, 4, 6, 4, 1]`
+e.g `challenge11(5)` returns `[1, 4, 6, 4, 1]`
 
 ### Challenge 12 - Anagram Detector
 
 __par 8__
 
-Implement a function which takes two strings, considering only the letters (case insensitive) not symbols or spaces return true if the strings are anagrams of one another or false if not
+Implement a function which takes two strings, considering only the letters (case insensitive) not symbols or spaces return true if the strings are anagrams of one another or false if not. Letters will all be English.
 
 e.g `challenge12("abc", "acb")` returns `True`
 
@@ -196,7 +196,7 @@ For instance '42' converts to '101010' therefore the function should return '3'
 
 __par 5__
 
-Implement a function which takes a string for each letter in the input string return the alphabetical position (eg a->1 b->2 c->3 etc) as a list.
+Implement a function which takes a string for each letter in the input string return the alphabetical position (eg a->1 b->2 c->3 etc) as a list. Letters will all be English.
 
 e.g `challenge14("abc")` returns `[1, 2, 3]`
 
@@ -216,7 +216,7 @@ e.g `challenge15([1, 2, 3, 4], -1)` returns `[4, 1, 2, 3]`
 
 ### Challenge 16 - Digital root
 
-__par 6__
+__par 5__
 
 Implement a function which sums the digits of the number until only one digit remains. For instance '9877' -> "9+8+7+7 = 31" -> "3+1 = 4" therefore the digital root of 9877 is 4
 
@@ -240,8 +240,8 @@ __par 6__
 
 Take two arguments as input each one will be a string either "rock", "paper" or "scissors". If argument 1 beats argument 2 return 1. If argument 2 beats argument 1 return 2 if the result is a draw return 0.
 
-e.g. `challenge18(rock, scissors)` returns `1`
+e.g. `challenge18("rock", "scissors")` returns `1`
 
-e.g. `challenge18(rock, paper)` returns `2`
+e.g. `challenge18("rock", "paper")` returns `2`
 
-e.g. `challenge18(scissors, scissors)` returns `0`
+e.g. `challenge18("scissors", "scissors")` returns `0`
