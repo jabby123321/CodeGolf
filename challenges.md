@@ -10,6 +10,8 @@ The par score is based on the lines which it took me to write them in python wit
 
 Par score examples will be added to par.py after the session
 
+__Please create solutions in a file called solutions.py__
+
 ## Rules
 
 1. Whitespace and comment lines do not contribute towards line count
